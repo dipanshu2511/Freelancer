@@ -59,4 +59,4 @@ python manage.py runserver
 
 📍 License
 
-This project is for academic and educational use.
+This project is for academic and educational use.# Freelancer
